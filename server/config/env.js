@@ -48,6 +48,9 @@ function int(name, fallback) {
 
 const NODE_ENV = optional("NODE_ENV", "development");
 const isProd = NODE_ENV === "production";
+const isHosted = isProd || Boolean(process.env.RENDER) || Boolean(process.env.VERCEL);
+const cookieSecure = isHosted;
+const cookieSameSite = isHosted ? "none" : "lax";
 
 function normalizeOrigin(value) {
   const clean = String(value || "")
@@ -102,7 +105,9 @@ const config = {
   port: int("PORT", 3000),
   frontendUrl: allowedOrigins[0],
   allowedOrigins,
-  trustProxy: bool("TRUST_PROXY", isProd || Boolean(process.env.VERCEL)),
+  trustProxy: bool("TRUST_PROXY", isHosted),
+  cookieSecure,
+  cookieSameSite,
 
 
   db: {

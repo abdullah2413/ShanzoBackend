@@ -9,8 +9,8 @@ const TTL_MS = 12 * 60 * 60 * 1000;
 function cookieBase() {
   return {
     httpOnly: true,
-    secure: config.isProd,
-    sameSite: config.isProd ? "none" : "lax",
+    secure: config.cookieSecure,
+    sameSite: config.cookieSameSite,
     path: "/"
   };
 }

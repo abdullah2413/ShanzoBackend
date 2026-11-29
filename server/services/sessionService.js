@@ -10,8 +10,8 @@ const ttlMs = () => config.session.ttlDays * 24 * 60 * 60 * 1000;
 function cookieBase() {
   return {
     httpOnly: true,
-    secure: config.isProd, // HTTPS-only in production
-    sameSite: config.isProd ? "none" : "lax",
+    secure: config.cookieSecure,
+    sameSite: config.cookieSameSite,
     path: "/"
   };
 }
