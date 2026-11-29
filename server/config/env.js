@@ -163,4 +163,3 @@ config.frontendRoot = path.resolve(config.projectRoot, "..", "frontend");
 
 
 module.exports = config;
-
