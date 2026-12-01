@@ -50,7 +50,7 @@ const NODE_ENV = optional("NODE_ENV", "development");
 const isProd = NODE_ENV === "production";
 const isHosted = isProd || Boolean(process.env.RENDER) || Boolean(process.env.VERCEL);
 const cookieSecure = isHosted;
-const cookieSameSite = isHosted ? "none" : "lax";
+const cookieSameSite = cookieSecure ? "none" : "lax";
 
 function normalizeOrigin(value) {
   const clean = String(value || "")

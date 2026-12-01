@@ -311,13 +311,13 @@
       "key": "site.header.mega-foot[2].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Six core service areas. One accountable partner."
+      "original": "Not sure where to start? We will help you find the right path."
     },
     {
       "key": "site.header.mega-foot[2].a.t1",
       "page": "home",
       "multiline": false,
-      "original": "View all services"
+      "original": "Get a Consultation"
     },
     {
       "key": "site.header.nav-list.li[3].a.t1",
@@ -377,43 +377,43 @@
       "key": "site.header.primary-nav.div[2].div[2].div.a.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Management"
+      "original": "Master Data Management"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[2].t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Integration"
+      "original": "Data Governance & Metadata"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[3].t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Visualization"
+      "original": "Data Quality & Cleansing"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[4].t1",
       "page": "home",
       "multiline": false,
-      "original": "Software Development & Automation"
+      "original": "Data Security & Privacy"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[5].t1",
       "page": "home",
       "multiline": false,
-      "original": "Consulting & Managed Services"
+      "original": "Data Architecture & Modeling"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[6].t1",
       "page": "home",
       "multiline": false,
-      "original": "Enterprise Automation"
+      "original": "All Data Management services"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[7].t1",
       "page": "home",
       "multiline": false,
-      "original": "View All Services"
+      "original": "Batch Processing (ETL / ELT)"
     },
     {
       "key": "site.header.primary-nav.div[2].div[2].div.a[8].t1",
@@ -533,145 +533,145 @@
       "key": "home.hero-slide.p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Enterprise Data · Governance · Integration"
+      "original": "SHANZOO TECHNOLOGIES INC. · ESTABLISHED 2014"
     },
     {
       "key": "home.hero-slide.h1.t1",
       "page": "home",
       "multiline": false,
-      "original": ", Regulatory & Risk Reporting and AI Automation"
+      "original": "Data Management | Data Integration |"
     },
     {
       "key": "home.hero-slide.h1.span.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Management, Data Integration"
+      "original": "Regulatory & Risk Reporting | AI Automation"
     },
     {
       "key": "home.hero-slide.p[2].t1",
       "page": "home",
       "multiline": true,
-      "original": "Dedicated to solving our clients' most complex data challenges, with a lean, highly skilled team of specialized architects and data engineers."
+      "original": "Shanzoo Technologies is dedicated to solving our clients' most complex data challenges. Our lean, highly skilled team of specialized architects and data engineers delivers proven expertise across our core service delivery areas."
     },
     {
       "key": "home.hero-actions.a.t1",
       "page": "home",
       "multiline": false,
-      "original": "Explore Data Services"
+      "original": "Explore Our Services"
     },
     {
       "key": "home.hero-slide[2].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Cloud · AI Automation · Managed Services"
+      "original": "TORONTO, ONTARIO, CANADA · WWW.SHANZOO.COM"
     },
     {
       "key": "home.hero-slide[2].h1.t1",
       "page": "home",
       "multiline": false,
-      "original": "Cloud Data Integration,"
+      "original": "Elite"
     },
     {
       "key": "home.hero-slide[2].h1.span.t1",
       "page": "home",
       "multiline": false,
-      "original": "AI Automation"
+      "original": "data architecture, EDW & advanced analytics"
     },
     {
       "key": "home.hero-slide[2].h1.t2",
       "page": "home",
       "multiline": false,
-      "original": "& Managed Services"
+      "original": "implementation"
     },
     {
       "key": "home.hero-slide[2].p[2].t1",
       "page": "home",
       "multiline": true,
-      "original": "Cloud data integration on AWS, AI-driven code conversion and automated workflows, and post-go-live support with incident management and defined SLAs."
+      "original": "With over 15 years of individual leadership expertise and a proven track record delivering complex initiatives for Fortune 500 enterprises and major financial institutions, Shanzoo Technologies combines the agility of a specialized technical consultancy with the rigorous governance and execution depth required for mission-critical enterprise environments."
     },
     {
       "key": "home.hero-actions.a.t1.dup2",
       "page": "home",
       "multiline": false,
-      "original": "Explore Our Services"
+      "original": "About Shanzoo Technologies"
     },
     {
       "key": "home.hero-ops.p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Core Service Areas"
+      "original": "Technology Capabilities"
     },
     {
       "key": "home.hero-ops-card.h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Management & Governance"
+      "original": "Cloud Infrastructure"
     },
     {
       "key": "home.hero-ops-card.p.t1",
       "page": "home",
       "multiline": true,
-      "original": "MDM, data quality, metadata & governance"
+      "original": "Scalable, resilient cloud environments"
     },
     {
       "key": "home.hero-ops-card[2].h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Integration & Ingestion"
+      "original": "Virtualization"
     },
     {
       "key": "home.hero-ops-card[2].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "ETL/ELT, cloud, API & legacy migration"
+      "original": "Consolidated compute and workloads"
     },
     {
       "key": "home.hero-ops-card[3].h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Load & Storage"
+      "original": "Custom Software"
     },
     {
       "key": "home.hero-ops-card[3].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Enterprise data warehousing & data lakehouse"
+      "original": "Purpose-built enterprise applications"
     },
     {
       "key": "home.hero-ops-card[4].h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "Advanced Analytics & BI"
+      "original": "Workflow Automation"
     },
     {
       "key": "home.hero-ops-card[4].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Dashboards, reporting & risk analytics"
+      "original": "Automate repetitive operations"
     },
     {
       "key": "home.hero-ops-card[5].h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "Regulatory & Risk Reporting"
+      "original": "DevOps"
     },
     {
       "key": "home.hero-ops-card[5].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Basel III, BCBS 239, OSFI, AML, FATCA"
+      "original": "Continuous delivery and reliability"
     },
     {
       "key": "home.hero-ops-card[6].h3.t1",
       "page": "home",
       "multiline": false,
-      "original": "AI Automation & Engineering"
+      "original": "Managed Services"
     },
     {
       "key": "home.hero-ops-card[6].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "AI-driven code conversion & EUC remediation"
+      "original": "Ongoing operations and support"
     },
     {
       "key": "home.hero-eco-hub.b.t1",
@@ -683,7 +683,7 @@
       "key": "home.hero-eco-hub.small.t1",
       "page": "home",
       "multiline": false,
-      "original": "Enterprise Data Architecture"
+      "original": "Enterprise Data Platform"
     },
     {
       "key": "home.hero-eco.span[5].span.t1",
@@ -713,7 +713,7 @@
       "key": "home.hero-eco.span[9].span.t1",
       "page": "home",
       "multiline": false,
-      "original": "AML"
+      "original": "Security"
     },
     {
       "key": "home.hero-eco.span[10].span.t1",
@@ -731,7 +731,7 @@
       "key": "home.hero-eco.span[12].span.t1",
       "page": "home",
       "multiline": false,
-      "original": "Basel III"
+      "original": "CDC"
     },
     {
       "key": "home.hero-eco.span[13].span.t1",
@@ -743,7 +743,7 @@
       "key": "home.hero-eco.span[14].span.t1",
       "page": "home",
       "multiline": false,
-      "original": "Real-Time"
+      "original": "Streaming"
     },
     {
       "key": "home.hero-eco.span[15].small.t1",
@@ -755,7 +755,7 @@
       "key": "home.hero-eco.span[16].small.t1",
       "page": "home",
       "multiline": false,
-      "original": "AI Automation"
+      "original": "Applications"
     },
     {
       "key": "home.hero-eco.span[17].small.t1",
@@ -767,7 +767,7 @@
       "key": "home.hero-eco.span[18].small.t1",
       "page": "home",
       "multiline": false,
-      "original": "EUC Remediation"
+      "original": "Files / APIs"
     },
     {
       "key": "home.hero-eco.span[19].small.t1",
@@ -791,7 +791,7 @@
       "key": "home.hero-eco.span[22].small.t1",
       "page": "home",
       "multiline": false,
-      "original": "Legacy Migration"
+      "original": "Business Apps"
     },
     {
       "key": "home.hero-media-foot[2].span.span.t1",
@@ -809,25 +809,25 @@
       "key": "home.hero-float[2].span[2].small.t1",
       "page": "home",
       "multiline": false,
-      "original": "Established 2014"
+      "original": "Enterprise Ready"
     },
     {
       "key": "home.hero-float[2].span[2].b.t1",
       "page": "home",
       "multiline": false,
-      "original": "Specialized Architects & Data Engineers"
+      "original": "Scalable · Secure · Supported"
     },
     {
       "key": "home.hero-float[3].span[2].small.t1",
       "page": "home",
       "multiline": false,
-      "original": "Enterprise Ready"
+      "original": "Trusted Data"
     },
     {
       "key": "home.hero-float[3].span[2].b.t1",
       "page": "home",
       "multiline": false,
-      "original": "Post-Go-Live Support · SLAs"
+      "original": "Governed Enterprise Information"
     },
     {
       "key": "home.hero-strip-list.li.span.t1",
@@ -935,13 +935,13 @@
       "key": "home.section[2].div.div.h2.t1",
       "page": "home",
       "multiline": false,
-      "original": "A Toronto-based data architecture and"
+      "original": "A Toronto-based data architecture and advanced analytics firm."
     },
     {
       "key": "home.section[2].div.div.p[2].t1",
       "page": "home",
       "multiline": true,
-      "original": "Established in 2014, with a lean, highly skilled team of specialized architects and data engineers, Shanzoo Technologies Inc. bridges complex data management, data integration, regulatory, risk, and business analytics requirements with scalable, high-performance technical solutions."
+      "original": "Shanzoo Technologies Inc. is a Toronto-based data architecture, enterprise data warehousing (EDW), and advanced analytics implementation firm specializing in"
     },
     {
       "key": "home.section[2].div.div.p[2].strong.t1",
@@ -959,13 +959,13 @@
       "key": "home.section[2].div.div.p[3].t1",
       "page": "home",
       "multiline": true,
-      "original": "Our team members carry extensive domain experience across capital markets, banking, e-commerce, retail, data management & integration, and healthcare sectors."
+      "original": "Established in 2014, with a lean, highly skilled team of specialized architects and data engineers, Shanzoo Technologies bridges complex data management, data integration, regulatory, risk, and business analytics requirements with scalable, high-performance technical solutions. Our team members carry extensive domain experience across capital markets, banking, e-commerce, retail, data management & integration, and healthcare sectors."
     },
     {
       "key": "home.section[2].div.div.div.t1",
       "page": "home",
       "multiline": false,
-      "original": "Data Management │ Data Integration │ Regulatory & Risk Reporting │ AI Automation"
+      "original": "The company was founded on the principle that modern enterprises require agile, first-principles technical leadership capable of bridging complex regulatory requirements with scalable, high-performance data architecture."
     },
     {
       "key": "home.section[2].div.div[2].article.div.h3.t1",
@@ -1019,19 +1019,19 @@
       "key": "home.section[3].div.div.p.t1",
       "page": "home",
       "multiline": true,
-      "original": "Industries We Serve"
+      "original": "Connected Technology"
     },
     {
       "key": "home.section[3].div.div.h2.t1",
       "page": "home",
       "multiline": false,
-      "original": "Deep Domain Expertise Across"
+      "original": "One Technology Ecosystem. Built Around Your Business."
     },
     {
       "key": "home.section[3].div.div.p[2].t1",
       "page": "home",
       "multiline": true,
-      "original": "Extensive experience across capital markets, banking, e-commerce, retail, and healthcare sectors."
+      "original": "Rather than a stack of disconnected tools, SHANZOO connects data, software, cloud and ongoing operations around the way your business actually runs."
     },
     {
       "key": "home.section[3].div.div.ul.li.span.t1",
@@ -1151,19 +1151,19 @@
       "key": "home.section-head.p.t1",
       "page": "home",
       "multiline": true,
-      "original": "What we do"
+      "original": "How We Deliver"
     },
     {
       "key": "home.section-head.h2.t1",
       "page": "home",
       "multiline": false,
-      "original": "Better data. Smarter systems. Stronger operations."
+      "original": "From Business Challenge to Working Solution."
     },
     {
       "key": "home.section-head.p[2].t1",
       "page": "home",
       "multiline": true,
-      "original": "SHANZOO is a Toronto-based technology partner for enterprise data management, integration, AI, cloud and custom software — helping organizations turn complex information into trusted, everyday business intelligence."
+      "original": "A clear, connected path — so you always know where the work stands and what comes next."
     },
     {
       "key": "home.section[4].div.ol.li.span.t1",
@@ -1253,19 +1253,19 @@
       "key": "home.section-head.p.t1.dup2",
       "page": "home",
       "multiline": true,
-      "original": "How We Deliver"
+      "original": "Explore Our Services"
     },
     {
       "key": "home.section-head.h2.t1.dup2",
       "page": "home",
       "multiline": false,
-      "original": "From Business Challenge to Working Solution."
+      "original": "Find the capability that matches your challenge."
     },
     {
       "key": "home.section-head.p[2].t1.dup2",
       "page": "home",
       "multiline": true,
-      "original": "A clear, connected path — so you always know where the work stands and what comes next."
+      "original": "Browse the six core service areas — or talk to us and we will help you choose."
     },
     {
       "key": "home.section[5].div.div[2].div.button.t1",
@@ -1667,19 +1667,19 @@
       "key": "home.section-head.p.t1.dup3",
       "page": "home",
       "multiline": true,
-      "original": "Data Services Expertise"
+      "original": "Proven Track Record"
     },
     {
       "key": "home.section-head.h2.t1.dup3",
       "page": "home",
       "multiline": false,
-      "original": "Built Around the Way Your Data Works."
+      "original": "Selected Experience."
     },
     {
       "key": "home.section-head.p[2].t1.dup3",
       "page": "home",
       "multiline": true,
-      "original": "From trusted master data to real-time integration, explore the capabilities that keep enterprise data connected, governed and ready to use."
+      "original": "Enterprise data, regulatory, MDM and AI automation achievements delivered for major financial institutions."
     },
     {
       "key": "home.section[6].div.div[2].article.div.span.t1",
@@ -2339,7 +2339,7 @@
       "key": "site.footer.footer-bottom[2].p.t1",
       "page": "home",
       "multiline": true,
-      "original": "© 2026 Shanzoo Technologies Inc. All rights reserved."
+      "original": "Toronto, Ontario, Canada - Phone +1 647 546 9772 - www.shanzoo.com"
     },
     {
       "key": "site.footer.footer-bottom[2].p[2].t1",
@@ -17748,2910 +17748,6 @@
       "page": "services-software-development",
       "multiline": false,
       "original": "Contact SHANZOO"
-    },
-    {
-      "key": "site.header.mega-grid.a.span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Management"
-    },
-    {
-      "key": "site.header.mega-grid.a.span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Govern, secure and improve critical information"
-    },
-    {
-      "key": "site.header.mega-grid.a[2].span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "site.header.mega-grid.a[2].span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Connect systems and automate the flow of data"
-    },
-    {
-      "key": "site.header.mega-grid.a[3].span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Visualization"
-    },
-    {
-      "key": "site.header.mega-grid.a[3].span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Turn complex data into clear decisions"
-    },
-    {
-      "key": "site.header.mega-grid.a[4].span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Software Development & Automation"
-    },
-    {
-      "key": "site.header.mega-grid.a[4].span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Custom tools and workflow automation"
-    },
-    {
-      "key": "site.header.mega-grid.a[5].span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Consulting & Managed Services"
-    },
-    {
-      "key": "site.header.mega-grid.a[5].span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Strategic guidance and dependable support"
-    },
-    {
-      "key": "site.header.mega-grid.a[6].span[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Enterprise Automation"
-    },
-    {
-      "key": "site.header.mega-grid.a[6].span[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Simplify operations with intelligent workflows"
-    },
-    {
-      "key": "home.hero-strip-list.li.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management"
-    },
-    {
-      "key": "home.hero-strip-list.li[2].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Governance"
-    },
-    {
-      "key": "home.hero-strip-list.li[3].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Quality"
-    },
-    {
-      "key": "home.hero-strip-list.li[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "home.hero-strip-list.li[5].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Industries"
-    },
-    {
-      "key": "home.hero-strip-list.li[6].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "About"
-    },
-    {
-      "key": "home.hero-strip-list.li[7].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management"
-    },
-    {
-      "key": "home.hero-strip-list.li[8].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Governance"
-    },
-    {
-      "key": "home.hero-strip-list.li[9].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Quality"
-    },
-    {
-      "key": "home.hero-strip-list.li[10].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "home.hero-strip-list.li[11].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Industries"
-    },
-    {
-      "key": "home.hero-strip-list.li[12].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "About"
-    },
-    {
-      "key": "home.main.div.div.div.div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "2014"
-    },
-    {
-      "key": "home.main.div.div.div.div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Established"
-    },
-    {
-      "key": "home.main.div.div.div.div[2].strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "15+"
-    },
-    {
-      "key": "home.main.div.div.div.div[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Years of Experience"
-    },
-    {
-      "key": "home.main.div.div.div.div[3].strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "6"
-    },
-    {
-      "key": "home.main.div.div.div.div[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Core Service Areas"
-    },
-    {
-      "key": "home.main.div.div.div.div[4].strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Toronto"
-    },
-    {
-      "key": "home.main.div.div.div.div[4].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Based in Canada"
-    },
-    {
-      "key": "home.section[2].div.div.h2.t2",
-      "page": "home",
-      "multiline": false,
-      "original": "advanced analytics firm."
-    },
-    {
-      "key": "home.section[2].div.div[2].article.div[2].h3.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management (MDM)"
-    },
-    {
-      "key": "home.section[2].div.div[2].article.div[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Single sources of truth across disparate enterprise books of record, with customer consolidation across multiple source systems."
-    },
-    {
-      "key": "home.section[2].div.div[2].article[2].div[2].h3.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Governance & Metadata"
-    },
-    {
-      "key": "home.section[2].div.div[2].article[2].div[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Metadata management & lineage and enterprise data governance, aligned with regulatory standards such as Basel III and BCBS 239."
-    },
-    {
-      "key": "home.section[2].div.div[2].article[3].div[2].h3.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Quality & Profiling"
-    },
-    {
-      "key": "home.section[2].div.div[2].article[3].div[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Automated profiling, cleansing routines, and Test Data Management (TDM), using tools such as Informatica Data Quality (IDQ) and IBM Optim."
-    },
-    {
-      "key": "home.section[2].div.div[2].article[4].div[2].h3.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration & Ingestion"
-    },
-    {
-      "key": "home.section[2].div.div[2].article[4].div[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "ETL/ELT pipeline architecture, cloud data integration, API & real-time data integration, and legacy data migration."
-    },
-    {
-      "key": "home.section[3].div.div.h2.t2",
-      "page": "home",
-      "multiline": false,
-      "original": "Industries"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Banking & Financial Services"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Enterprise data warehousing and regulatory reporting (Basel III, BCBS 239, OSFI) for major Canadian chartered banks and financial institutions."
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Healthcare"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Extensive domain experience across the healthcare sector."
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[2].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Capital Markets"
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Capital markets risk reporting architectures, and AML data consolidation across 30 capital markets source systems at BMO Capital Markets."
-    },
-    {
-      "key": "home.section[3].div.div[2].div.article[3].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore"
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "E-Commerce"
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Extensive domain experience across the e-commerce sector."
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore"
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Retail"
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Extensive domain experience across the retail sector."
-    },
-    {
-      "key": "home.section[3].div.div[2].div[2].article[2].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore"
-    },
-    {
-      "key": "home.section[4].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "CORE CAPABILITIES"
-    },
-    {
-      "key": "home.section[4].div.div.h2.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Six Core Service"
-    },
-    {
-      "key": "home.section[4].div.div.h2.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Delivery Areas"
-    },
-    {
-      "key": "home.section[4].div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "A lean, highly skilled team of specialized architects and data engineers delivering proven expertise across our core service delivery areas."
-    },
-    {
-      "key": "home.section[4].div.div[2].article.div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "01"
-    },
-    {
-      "key": "home.section[4].div.div[2].article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Management & Governance"
-    },
-    {
-      "key": "home.section[4].div.div[2].article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "MDM, data quality & profiling, metadata management & lineage, test data management, and enterprise data governance."
-    },
-    {
-      "key": "home.section[4].div.div[2].article[2].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "02"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration & Ingestion"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "ETL/ELT pipeline architecture, cloud data integration (AWS), API & real-time integration, and legacy data migration."
-    },
-    {
-      "key": "home.section[4].div.div[2].article[3].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "03"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Load & Storage Architecture"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Enterprise data warehousing, data lakehouse implementation (Hadoop, Hive), and database optimization."
-    },
-    {
-      "key": "home.section[4].div.div[2].article[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "04"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[4].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Advanced Analytics & Business Intelligence"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[4].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Dimensional relational modeling, enterprise dashboards & reporting, and capital markets & risk analytics."
-    },
-    {
-      "key": "home.section[4].div.div[2].article[5].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "05"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[5].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Regulatory Compliance & Risk Reporting"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[5].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Basel III, BCBS 239, OSFI, SA-CCR, Pillar 3, AML data solutions, and FATCA / U.S. 871(m) reporting."
-    },
-    {
-      "key": "home.section[4].div.div[2].article[6].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "06"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[6].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AI Automation & Modern Engineering"
-    },
-    {
-      "key": "home.section[4].div.div[2].article[6].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "AI-driven code conversion, automated metadata & STM generation, EUC remediation, and custom Python data automation."
-    },
-    {
-      "key": "home.section[5].div.ul.li.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Data you can trust"
-    },
-    {
-      "key": "home.section[5].div.ul.li[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Systems that connect"
-    },
-    {
-      "key": "home.section[5].div.ul.li[3].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Operations that scale"
-    },
-    {
-      "key": "home.section[6].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Connected Technology"
-    },
-    {
-      "key": "home.section[6].div.div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "One Technology Ecosystem. Built Around Your Business."
-    },
-    {
-      "key": "home.section[6].div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Rather than a stack of disconnected tools, SHANZOO connects data, software, cloud and ongoing operations around the way your business actually runs."
-    },
-    {
-      "key": "home.section[6].div.div.ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data you can govern and trust"
-    },
-    {
-      "key": "home.section[6].div.div.ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Software built for real workflows"
-    },
-    {
-      "key": "home.section[6].div.div.ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Cloud and operations that stay managed"
-    },
-    {
-      "key": "home.section[6].div.div.div.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore Solutions"
-    },
-    {
-      "key": "home.section[6].div.div.div.a[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "View All Services"
-    },
-    {
-      "key": "home.section[6].div.div[2].div.div.b.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Your Business"
-    },
-    {
-      "key": "home.section[6].div.div[2].div.div.small.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data · Build · Operate"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div.div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div.ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Management"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div.ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div.ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Governance"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[2].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Build"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[2].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Software Development"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[2].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Automation"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[2].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Custom Applications"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[3].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Operate"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[3].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Cloud & Virtualization"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[3].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Managed Services"
-    },
-    {
-      "key": "home.section[6].div.div[2].div[3].div[3].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Consulting"
-    },
-    {
-      "key": "home.section[7].div.ol.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "01"
-    },
-    {
-      "key": "home.section[7].div.ol.li.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Understand"
-    },
-    {
-      "key": "home.section[7].div.ol.li.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We map your systems, data and goals to find where the real friction is."
-    },
-    {
-      "key": "home.section[7].div.ol.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "02"
-    },
-    {
-      "key": "home.section[7].div.ol.li[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Design"
-    },
-    {
-      "key": "home.section[7].div.ol.li[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We shape a practical architecture and plan that fits your scale and constraints."
-    },
-    {
-      "key": "home.section[7].div.ol.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "03"
-    },
-    {
-      "key": "home.section[7].div.ol.li[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Build & Connect"
-    },
-    {
-      "key": "home.section[7].div.ol.li[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We implement, integrate and test — connecting new and existing systems safely."
-    },
-    {
-      "key": "home.section[7].div.ol.li[4].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "04"
-    },
-    {
-      "key": "home.section[7].div.ol.li[4].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Operate & Improve"
-    },
-    {
-      "key": "home.section[7].div.ol.li[4].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We manage, monitor and keep improving the environment well after go-live."
-    },
-    {
-      "key": "home.section[7].div.div[2].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore How We Work"
-    },
-    {
-      "key": "home.section[7].div.div[2].a[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Start a Conversation"
-    },
-    {
-      "key": "home.section[8].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "HOW WE WORK"
-    },
-    {
-      "key": "home.section[8].div.div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Our Four-Pillar Quality"
-    },
-    {
-      "key": "home.section[8].div.div.h2.t2",
-      "page": "home",
-      "multiline": false,
-      "original": "Management Framework"
-    },
-    {
-      "key": "home.process-card.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "01"
-    },
-    {
-      "key": "home.process-card.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Plan"
-    },
-    {
-      "key": "home.process-card.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "A Quality Plan tailored to client requirements defines data quality metrics, architectural templates, and checkpoints from requirements gathering through post-go-live support."
-    },
-    {
-      "key": "home.process-card[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "02"
-    },
-    {
-      "key": "home.process-card[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Control"
-    },
-    {
-      "key": "home.process-card[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Data profiling, ETL validation rules, and automated testing scripts are evaluated, and an independent reviewer assesses each deliverable."
-    },
-    {
-      "key": "home.process-card[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "03"
-    },
-    {
-      "key": "home.process-card[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Assure"
-    },
-    {
-      "key": "home.process-card[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Structured architectural reviews and daily check-ins keep deliverables on schedule and within budget, with issues resolved immediately or escalated."
-    },
-    {
-      "key": "home.process-card[4].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "04"
-    },
-    {
-      "key": "home.process-card[4].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Improve"
-    },
-    {
-      "key": "home.process-card[4].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "A lessons-learned review at the close of each engagement identifies improvements for future engagements."
-    },
-    {
-      "key": "home.section[9].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "OUR SERVICES & SOLUTIONS"
-    },
-    {
-      "key": "home.section[9].div.div.h2.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data, Integration,"
-    },
-    {
-      "key": "home.section[9].div.div.h2.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Regulatory & AI Services"
-    },
-    {
-      "key": "home.section[9].div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Dedicated to solving our clients' most complex data challenges across six core service delivery areas."
-    },
-    {
-      "key": "home.section[9].div.div[2].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "All"
-    },
-    {
-      "key": "home.section[9].div.div[2].button[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Services"
-    },
-    {
-      "key": "home.section[9].div.div[2].button[3].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Regulatory & AI"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Core Service"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "DATA MANAGEMENT"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Management & Governance"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Single sources of truth across disparate enterprise books of record."
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management (MDM)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Metadata management & lineage, enterprise data governance"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data quality & profiling, Test Data Management (TDM)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article.div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "DATA INTEGRATION"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration & Ingestion"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "End-to-end enterprise data integration pipelines connecting production source systems to centralized data warehouses and cloud repositories."
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ETL/ELT pipeline architecture (Informatica, SSIS, Talend)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Cloud data integration (AWS S3, Redshift, Athena, Glue/Crawlers)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "API & real-time data integration, legacy data migration"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[2].div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "DATA STORAGE"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Load & Storage Architecture"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Enterprise data warehousing, data lakehouse and database optimization."
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Enterprise Data Warehousing (EDW)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data lakehouse implementation (Hadoop, Hive)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Database optimization (Oracle, MS SQL Server, DB2)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[3].div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ANALYTICS & BI"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Advanced Analytics & Business Intelligence"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Dimensional and relational modeling, executive BI dashboards and risk analytics."
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Dimensional relational modeling"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Enterprise dashboards & reporting (Tableau, Business Objects, OBIEE, Power BI)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Capital markets & risk analytics"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[4].div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "REGULATORY"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Regulatory Compliance & Risk Reporting"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Regulatory risk reporting and compliance architectures for major financial institutions."
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Basel III, BCBS 239, OSFI, SA-CCR, RWA, EAD, Pillar 3"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Anti-Money Laundering (AML) data solutions (Oracle Mantas)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Tax & compliance reporting (FATCA, U.S. 871(m))"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[5].div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AI AUTOMATION"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AI Automation & Modern Engineering"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "LLMs and Python automation to modernize legacy systems."
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AI-driven code conversion (Python, GitHub Copilot, LLM APIs)"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li[2].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Automated metadata & STM generation"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "✔"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].ul.li[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "EUC remediation, custom Python data automation & validation"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].div[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PRICING"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].div[4].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Per Statement of Work"
-    },
-    {
-      "key": "home.section[9].div.div[3].article[6].div[4].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Request Quote"
-    },
-    {
-      "key": "home.section[10].div.div[2].div.div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "01 / 06"
-    },
-    {
-      "key": "home.section[10].div.div[2].div.div.div.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management (MDM)"
-    },
-    {
-      "key": "home.section[10].div.div[2].div.div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Unified, consistent and trusted enterprise data."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "01"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a.span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Master Data Management (MDM)"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a.span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Unified, consistent and trusted enterprise data."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "02"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[2].span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Governance & Metadata"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[2].span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Clear ownership, standards, lineage and control."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "03"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[3].span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Quality & Cleansing"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[3].span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Improve accuracy, consistency and reliability."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[4].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "04"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[4].span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[4].span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Connect applications, systems and enterprise data."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[5].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "05"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[5].span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ETL / ELT & Data Pipelines"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[5].span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Build scalable pipelines for modern data platforms."
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[6].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "06"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[6].span[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CDC & Real-Time Streaming"
-    },
-    {
-      "key": "home.section[10].div.div[2].div[2].a[6].span[3].span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Move and synchronize changing data in real time."
-    },
-    {
-      "key": "home.section[10].div.p.a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Explore Industries & Use Cases"
-    },
-    {
-      "key": "home.section[11].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "PROVEN TRACK RECORD"
-    },
-    {
-      "key": "home.section[11].div.div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Delivered for Major Financial Institutions"
-    },
-    {
-      "key": "home.section[11].div.div[2].article.div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CAPITAL MARKETS"
-    },
-    {
-      "key": "home.section[11].div.div[2].article.div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CLOUD DATA"
-    },
-    {
-      "key": "home.section[11].div.div[2].article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Citibank"
-    },
-    {
-      "key": "home.section[11].div.div[2].article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Cloud data architecture and integration models for capital markets risk reporting on AWS (S3, Redshift, Athena, Glue crawlers)."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[2].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CAPITAL MARKETS"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[2].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "REGULATORY REPORTING"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TD Securities"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Centralized data repositories and unified risk dashboards for OSFI, Pillar 3, SA-CCR, RWA, and XCVA regulatory reporting."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[3].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BANKING"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[3].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ENTERPRISE INTEGRATION"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BMO"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "End-to-end enterprise integration from production systems to the EDW and SAP Bank Analyzer, supporting Basel III regulatory data architectures."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[4].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CAPITAL MARKETS"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[4].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AML"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[4].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BMO Capital Markets"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[4].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Data consolidation across 30 capital markets source systems into an enterprise data lake for Anti-Money Laundering (AML) surveillance."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[5].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BANKING"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[5].div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "CREDIT RISK"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[5].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TD Bank"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[5].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "RISE Credit Risk project: multi-phase regulatory data warehousing solutions to achieve BCBS 239 compliance."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[6].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Discuss your data challenge"
-    },
-    {
-      "key": "home.section[11].div.div[2].article[6].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Contact Babar Khan, Director, to discuss your data management, integration, regulatory, or AI automation needs."
-    },
-    {
-      "key": "home.section[11].div.div[2].article[6].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "START A CONVERSATION"
-    },
-    {
-      "key": "home.section[12].div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Platform & Technology"
-    },
-    {
-      "key": "home.section[12].div.h2.t2",
-      "page": "home",
-      "multiline": false,
-      "original": "Expertise"
-    },
-    {
-      "key": "home.section[12].div.div.div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AWS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[2].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "MICROSOFT AZURE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[3].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "HADOOP"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[4].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "HIVE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[5].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "INFORMATICA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[6].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "SSIS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[7].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TALEND"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[8].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ORACLE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[9].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "MS SQL SERVER"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[10].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "IBM DB2"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[11].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TERADATA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[12].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "NETEZZA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[13].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TABLEAU"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[14].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BUSINESS OBJECTS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[15].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "OBIEE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[16].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "POWER BI"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[17].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PYTHON"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[18].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "GITHUB COPILOT"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[19].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "LLM APIS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[20].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "AWS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[21].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "MICROSOFT AZURE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[22].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "HADOOP"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[23].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "HIVE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[24].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "INFORMATICA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[25].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "SSIS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[26].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TALEND"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[27].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "ORACLE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[28].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "MS SQL SERVER"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[29].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "IBM DB2"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[30].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TERADATA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[31].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "NETEZZA"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[32].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "TABLEAU"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[33].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "BUSINESS OBJECTS"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[34].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "OBIEE"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[35].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "POWER BI"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[36].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PYTHON"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[37].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "GITHUB COPILOT"
-    },
-    {
-      "key": "home.section[12].div.div.div.span[38].t1",
-      "page": "home",
-      "multiline": false,
-      "original": "LLM APIS"
-    },
-    {
-      "key": "home.section[13].div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Trusted Enterprise Clients & Industry Partners"
-    },
-    {
-      "key": "home.section[14].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "CERTIFICATIONS & COMPLIANCE"
-    },
-    {
-      "key": "home.section[14].div.div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Registrations & Credentials"
-    },
-    {
-      "key": "home.section[14].div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Active vendor registrations on federal and state procurement portals, and certified data professionals."
-    },
-    {
-      "key": "home.section[14].div.div[2].article.h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "SAM.gov Registration"
-    },
-    {
-      "key": "home.section[14].div.div[2].article.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Active SAM.gov registration. UEI: QTG3RQKYXLU5 · CAGE: L15N6."
-    },
-    {
-      "key": "home.section[14].div.div[2].article[2].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Certified Professionals"
-    },
-    {
-      "key": "home.section[14].div.div[2].article[2].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Team members hold industry certifications including Oracle OCP DBA, ITIL Foundation V3, and AWS certified architects."
-    },
-    {
-      "key": "home.section[14].div.div[2].article[3].h3.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Delivery Accountability"
-    },
-    {
-      "key": "home.section[14].div.div[2].article[3].p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "The technical team that designs the data architecture is directly accountable for its implementation, data quality validation, and ongoing optimization."
-    },
-    {
-      "key": "home.section[14].div.div[3].div.span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Location"
-    },
-    {
-      "key": "home.section[14].div.div[3].div.strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Toronto, Ontario, Canada"
-    },
-    {
-      "key": "home.section[14].div.div[3].div[2].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "PROCUREMENT"
-    },
-    {
-      "key": "home.section[14].div.div[3].div[2].strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "SAM.gov · SAP Ariba Network"
-    },
-    {
-      "key": "home.section[14].div.div[3].div[3].span.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "NAICS"
-    },
-    {
-      "key": "home.section[14].div.div[3].div[3].strong.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "541512, 541511, 518210, 541519, 541611, 541618"
-    },
-    {
-      "key": "home.section[15].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "FAQ"
-    },
-    {
-      "key": "home.section[15].div.div.h2.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Frequently asked"
-    },
-    {
-      "key": "home.section[15].div.div.h2.t2",
-      "page": "home",
-      "multiline": false,
-      "original": "questions"
-    },
-    {
-      "key": "home.section[15].div.div.p[2].t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Don't see your question?"
-    },
-    {
-      "key": "home.section[15].div.div.p[2].a.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Reach out"
-    },
-    {
-      "key": "home.section[15].div.div.p[2].t2",
-      "page": "home",
-      "multiline": true,
-      "original": "."
-    },
-    {
-      "key": "home.section[15].div.div[2].div.button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Do you work with government and public-sector organizations?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div.div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We maintain active vendor registrations on federal and state procurement portals, including SAM.gov (UEI: QTG3RQKYXLU5 / CAGE: L15N6) and SAP Ariba Network, and we target Fortune 500 enterprises, major financial institutions, and government agencies."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[2].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Which platforms and vendors do you support?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[2].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Our expertise includes AWS (S3, Redshift, Athena, Glue/Crawlers), Microsoft Azure, Hadoop, Hive, Informatica, SSIS, Talend, Oracle, MS SQL Server, IBM DB2, Teradata, Netezza, Tableau, Business Objects, OBIEE, Power BI, Python, GitHub Copilot, and LLM APIs."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[3].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "What data solutions do you deliver?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[3].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We deliver six core service areas: Data Management & Governance; Data Integration & Ingestion; Data Load & Storage Architecture; Advanced Analytics & Business Intelligence; Regulatory Compliance & Risk Reporting; and AI Automation & Modern Engineering."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[4].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Can you integrate with our existing systems?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[4].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "We architect end-to-end enterprise data integration pipelines connecting production source systems to centralized Enterprise Data Warehouses (EDW) and cloud repositories, including ETL/ELT pipelines, API & real-time data integration, and legacy data migration. For example, we integrated transactions across 30 capital markets source systems into an enterprise data lake at BMO Capital Markets."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[5].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "Do you provide ongoing support after implementation?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[5].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Yes. Our Managed Services & Quality Assurance division oversees post-go-live support, automated data quality profiling, incident management, and adherence to defined SLAs."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[6].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "How does pricing work?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[6].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Our pricing is structured around fully burdened labor rates reflecting role expertise, technical scope, and general administrative overhead. Each engagement is initiated with a detailed Statement of Work (SOW) itemizing deliverables, labor categories, and milestones. Project budgets and hours are tracked via dedicated cost centers and reviewed weekly by engagement leads, with proactive client notification upon reaching 75% budget consumption."
-    },
-    {
-      "key": "home.section[15].div.div[2].div[7].button.t1",
-      "page": "home",
-      "multiline": false,
-      "original": "How do we start a project with Shanzoo?"
-    },
-    {
-      "key": "home.section[15].div.div[2].div[7].div.div.p.t1",
-      "page": "home",
-      "multiline": true,
-      "original": "Each engagement is initiated with a detailed Statement of Work (SOW), and a Quality Plan tailored to your requirements is developed at the outset. To begin, contact Babar Khan, Director, at babar.khan@shanzoo.com or +1 647 546 9772."
-    },
-    {
-      "key": "services-ai-development.content.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Skip to main content"
-    },
-    {
-      "key": "site.topbar.topbar-tagline.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Enterprise Data Management & Integration"
-    },
-    {
-      "key": "site.topbar.topbar-item.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Toronto, Ontario, Canada"
-    },
-    {
-      "key": "site.header.nav-panel-title.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Menu"
-    },
-    {
-      "key": "site.header.nav-link.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Home"
-    },
-    {
-      "key": "site.header.mega-label.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "About SHANZOO"
-    },
-    {
-      "key": "site.header.mega-desc.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Who we are and what we do"
-    },
-    {
-      "key": "site.header.mega-foot-note.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Six core service areas. One accountable partner."
-    },
-    {
-      "key": "site.header.mega-foot.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "View all services"
-    },
-    {
-      "key": "site.header.mobile-actions.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Get a Consultation"
-    },
-    {
-      "key": "site.header.header-login.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Login"
-    },
-    {
-      "key": "site.header.header-signup.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Sign Up"
-    },
-    {
-      "key": "site.header.header-actions.a[3].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Get a Consultation"
-    },
-    {
-      "key": "services-ai-development.section.div.div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "AI Development Service"
-    },
-    {
-      "key": "services-ai-development.section.div.div.h1.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "AI Development"
-    },
-    {
-      "key": "services-ai-development.section.div.div.p[2].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Build practical, production-ready AI solutions that automate work, surface insight and improve everyday business decisions."
-    },
-    {
-      "key": "services-ai-development.nav.ol.li.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Home"
-    },
-    {
-      "key": "services-ai-development.nav.ol.li[2].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Services"
-    },
-    {
-      "key": "services-ai-development.nav.ol.li[3].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "AI Development"
-    },
-    {
-      "key": "services-ai-development.section.div.div.div[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Turns repetitive work and unused data into faster, more consistent outcomes."
-    },
-    {
-      "key": "services-ai-development.section.div.div.div[2].span[2].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Consultancy & delivery"
-    },
-    {
-      "key": "services-ai-development.hero-actions.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Request a Consultation"
-    },
-    {
-      "key": "services-ai-development.hero-actions.a[2].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Email Us"
-    },
-    {
-      "key": "services-ai-development.main.div.div.h2.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "On this page"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Overview"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[2].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Problems It Solves"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[3].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Key Benefits"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[4].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Technical Capabilities"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[5].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Business Use Cases"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[6].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "How SHANZOO Helps"
-    },
-    {
-      "key": "services-ai-development.main.div.div.ul.li[7].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "FAQ"
-    },
-    {
-      "key": "services-ai-development.mega-desc.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Talk through this service with our team."
-    },
-    {
-      "key": "services-ai-development.main.div.div.div.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Get a Consultation"
-    },
-    {
-      "key": "services-ai-development.section-head.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "In plain English"
-    },
-    {
-      "key": "services-ai-development.section-head.h2.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "What this service does for your business"
-    },
-    {
-      "key": "services-ai-development.overview.div[2].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "We start with a focused assessment, identify where AI genuinely helps, then build and integrate a solution your team can own and maintain."
-    },
-    {
-      "key": "services-ai-development.overview.div[3].div.div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "AI readiness and opportunity assessment"
-    },
-    {
-      "key": "services-ai-development.overview.div[3].div[2].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Use-case selection and value mapping"
-    },
-    {
-      "key": "services-ai-development.overview.div[3].div[3].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Model or LLM application build"
-    },
-    {
-      "key": "services-ai-development.overview.div[3].div[4].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Integration with your systems and workflows"
-    },
-    {
-      "key": "services-ai-development.overview.div[3].div[5].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Evaluation, monitoring and team enablement"
-    },
-    {
-      "key": "services-ai-development.panel.h4.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Repetitive, manual work"
-    },
-    {
-      "key": "services-ai-development.panel.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Skilled people spend hours on tasks — reading documents, sorting requests, re-keying data — that could be handled automatically."
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div.div[2].h4.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Automation where it counts"
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div.div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "High-volume, repetitive processes run consistently, freeing your team for judgement and relationships."
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[2].div[2].h4.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Faster, sharper decisions"
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[2].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Models surface patterns and predictions inside the tools your team already uses."
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[3].div[2].h4.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Pragmatic, not hype-driven"
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[3].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Every solution is scoped around a business outcome you can actually measure."
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[4].div[2].h4.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Built to be maintained"
-    },
-    {
-      "key": "services-ai-development.benefits.div[2].div[4].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Documented, monitored and handed over — not a black box you cannot touch."
-    },
-    {
-      "key": "services-ai-development.panel.ul.li.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "AI opportunity assessment and use-case prioritisation"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[2].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Machine-learning model development and evaluation"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[3].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Large-language-model and retrieval-augmented (RAG) applications"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[4].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Document, text and image processing"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[5].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Forecasting, scoring and classification models"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[6].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Data pipelines that feed models reliably"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[7].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Monitoring, evaluation and responsible-AI guardrails"
-    },
-    {
-      "key": "services-ai-development.panel.ul.li[8].t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Integration of AI into existing business applications"
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div.h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Document processing"
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Extract and classify information from forms, invoices and correspondence so staff review exceptions instead of typing."
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div[2].h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Customer and risk insight"
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Predict churn, prioritise leads and flag anomalies before they become expensive problems."
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div[3].h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Intelligent assistants"
-    },
-    {
-      "key": "services-ai-development.use-cases.div[2].div[3].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Internal assistants that answer questions from your own knowledge base, with sources they can point to."
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div.span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "1"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div.h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Discovery & goals"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "We start with a conversation to understand the outcome you want and the constraints you work within."
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "2"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[2].h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Current-state review"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[2].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "We examine your existing systems, data and processes to see exactly what stands in the way."
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[3].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "3"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[3].h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Solution design"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[3].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "You receive a clear, prioritised design with realistic effort and technology choices."
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[4].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "4"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[4].h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Delivery & improvement"
-    },
-    {
-      "key": "services-ai-development.approach.div[3].div[4].p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "We build with your team, test carefully, then monitor and improve over time."
-    },
-    {
-      "key": "services-ai-development.faqs.div[2].button.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Do we need huge amounts of data to start?"
-    },
-    {
-      "key": "services-ai-development.faqs.div[2].div.div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Not always. Many valuable use cases work well with the data you already have. We start where the value is clear and the data is good enough."
-    },
-    {
-      "key": "services-ai-development.faqs.div[3].button.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Will AI replace our team?"
-    },
-    {
-      "key": "services-ai-development.faqs.div[3].div.div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Our focus is augmentation — removing tedious work so your people can concentrate on judgement, relationships and the parts of the job that need a human."
-    },
-    {
-      "key": "services-ai-development.faqs.div[4].button.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "How do you keep AI responsible?"
-    },
-    {
-      "key": "services-ai-development.faqs.div[4].div.div.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "With clear scope, human review where it matters, documented behaviour and ongoing monitoring and evaluation."
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a.span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Data Management"
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a.span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Govern, secure and improve enterprise data across its lifecycle."
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[2].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Data Integration"
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[2].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Connect applications and data platforms through scalable integration architectures."
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[3].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Cloud & Virtualization"
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[3].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Modernize infrastructure with scalable cloud and virtualized environments."
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[4].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Software Development & Automation"
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[4].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Develop custom applications and automate repetitive business processes."
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[5].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Consulting & Managed Services"
-    },
-    {
-      "key": "services-ai-development.section.div.div[2].a[5].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Plan, implement, manage and continuously improve enterprise technology environments."
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a.span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Data Management Overview"
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a.span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "All five management services in one place"
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a[2].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Data Integration Overview"
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a[2].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "All five integration services in one place"
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a[3].span[2].strong.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "All Services"
-    },
-    {
-      "key": "services-ai-development.section.div.div[3].div.a[3].span[2].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "The complete SHANZOO service catalog"
-    },
-    {
-      "key": "services-ai-development.cta-banner.h2.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Want to talk about ai development?"
-    },
-    {
-      "key": "services-ai-development.cta-banner.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "Tell us about your challenge and we will point you in the right direction — quickly and honestly."
-    },
-    {
-      "key": "services-ai-development.cta-banner-actions.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Contact SHANZOO"
-    },
-    {
-      "key": "site.footer.footer-col.h3.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Company"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "About SHANZOO"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[2].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Why SHANZOO"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[3].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Our Approach"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[4].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Track Record"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[5].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Industries"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[6].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Insights"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li.span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "8 Marowyne Dr, Toronto, Ontario M2J 2A3, Canada"
-    },
-    {
-      "key": "site.footer.footer-col.ul.li[4].span.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Babar Khan, Director"
-    },
-    {
-      "key": "site.footer.footer-col.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Request a consultation"
-    },
-    {
-      "key": "site.footer.footer-bottom.p.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": true,
-      "original": "&copy; 2026 Shanzoo Technologies Inc. All rights reserved."
-    },
-    {
-      "key": "site.footer.footer-bottom.ul.li.a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Privacy Policy"
-    },
-    {
-      "key": "site.footer.footer-bottom.ul.li[2].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Terms of Use"
-    },
-    {
-      "key": "site.footer.footer-bottom.ul.li[3].a.t1",
-      "page": "frontend-services-ai-development",
-      "multiline": false,
-      "original": "Contact"
-    },
-    {
-      "key": "services-data-visualization.content.a.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Skip to main content"
-    },
-    {
-      "key": "site.topbar.topbar-pill.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Data Management"
-    },
-    {
-      "key": "site.header.nav-close.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "×"
-    },
-    {
-      "key": "services-data-visualization.section.div.div.p.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "Data Visualization Service"
-    },
-    {
-      "key": "services-data-visualization.section.div.div.h1.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Data Visualization"
-    },
-    {
-      "key": "services-data-visualization.section.div.div.p[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "Turn complex information into clear, decision-ready insight that helps teams act with greater confidence."
-    },
-    {
-      "key": "services-data-visualization.nav.ol.li.a.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Home"
-    },
-    {
-      "key": "services-data-visualization.nav.ol.li[2].a.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Services"
-    },
-    {
-      "key": "services-data-visualization.nav.ol.li[3].span.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Data Visualization"
-    },
-    {
-      "key": "services-data-visualization.section.div.div.div[2].span.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Dashboards that drive action"
-    },
-    {
-      "key": "services-data-visualization.section.div.div.div[2].span[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Clear storytelling for complex data"
-    },
-    {
-      "key": "services-data-visualization.hero-actions.a.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Request a Consultation"
-    },
-    {
-      "key": "services-data-visualization.hero-actions.a[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Email Us"
-    },
-    {
-      "key": "services-data-visualization.section-head.p.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "What we do"
-    },
-    {
-      "key": "services-data-visualization.section-head.h2.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Make performance visible and understandable."
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article.p.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "Strategy"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article.h3.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Dashboards built for the decisions that matter"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article.p[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "We identify the KPIs and business moments that matter most, then design dashboards around the decisions people actually need to make."
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[2].p.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "Design"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[2].h3.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Clear stories instead of noisy charts"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[2].p[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "We simplify complexity so leaders can quickly see trends, gaps and next actions without having to decode dense reports."
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[3].p.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "Delivery"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[3].h3.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Operational insight people can trust"
-    },
-    {
-      "key": "services-data-visualization.section.div.div[2].article[3].p[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": true,
-      "original": "From executive reporting to operational scorecards, we design visual experiences that are accurate, relevant and easy to interpret."
-    },
-    {
-      "key": "services-data-visualization.section.div.div.ul.li.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Clear dashboards for leaders and operators."
-    },
-    {
-      "key": "services-data-visualization.section.div.div.ul.li[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "More consistent KPI tracking across teams."
-    },
-    {
-      "key": "services-data-visualization.section.div.div.ul.li[3].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Less manual reporting and fewer decision delays."
-    },
-    {
-      "key": "services-data-visualization.panel.h3.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Typical engagement"
-    },
-    {
-      "key": "services-data-visualization.panel.ul.li.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Assess the current reporting and decision bottlenecks."
-    },
-    {
-      "key": "services-data-visualization.panel.ul.li[2].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Design KPI and dashboard structures around real work."
-    },
-    {
-      "key": "services-data-visualization.panel.ul.li[3].t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "Deploy and refine the experience with governance in place."
-    },
-    {
-      "key": "services-data-visualization.content.button.t1",
-      "page": "frontend-services-data-visualization",
-      "multiline": false,
-      "original": "↑"
     }
   ]
 }

@@ -59,7 +59,7 @@ app.use(
     },
     credentials: true,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization", "X-CSRF-Token"],
+    allowedHeaders: ["Accept", "Content-Type", "Authorization", "X-CSRF-Token"],
     maxAge: 600,
     optionsSuccessStatus: 204
   })
@@ -79,7 +79,7 @@ app.use(hpp());
 /* ------------------------------- API routes ------------------------------ */
 
 app.get("/health", (_req, res) => {
-  res.json({ status: "ok", time: new Date().toISOString() });
+  res.json({ status: "ok" });
 });
 
 app.use(
